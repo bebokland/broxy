@@ -1,0 +1,5 @@
+{
+	"localhost:1234": "localhost:8000",
+	"my-awesome-website:80": "localhost:1234",
+	"secret-project:80": "localhost:1234"
+}
